@@ -1,3 +1,5 @@
+
+
 # [PixelRL](https://arxiv.org/abs/1811.04323)
 
 
@@ -20,7 +22,7 @@ The PixelRL Denoiser
   <img src="action_map/Figure_4.png" width="200px"/> 
   <img src="action_map/Figure_5.png" width="200px"/> 
 
-`Just run Train_torch.py.`
+`Just run Train_torch.py (it loads ./torch_initweight/sig25_gray.pth).`
 
 
 # Citation
@@ -44,6 +46,3 @@ Please quote the original paper.
     pages={1704-1719}
 }
 ```
-
-
-
